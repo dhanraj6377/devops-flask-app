@@ -18,7 +18,7 @@ spec:
       containers:
       - name: flask-app
         # Make sure to add your username here
-        image: ghcr.io/<YOUR_GITHUB_USERNAME>/devops-flask-app:latest
+        image: ghcr.io/dhanraj6377/devops-flask-app:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 5000
