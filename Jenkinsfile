@@ -3,6 +3,7 @@ pipeline {
     
     environment {
         // Change this to your actual GitHub username
+        PATH = "/opt/homebrew/bin:/usr/local/bin:${env.PATH}"
         GITHUB_USER = 'dhanraj6377'
         IMAGE_NAME = "ghcr.io/${GITHUB_USER}/devops-flask-app:latest"
     }
